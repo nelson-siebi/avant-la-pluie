@@ -1,0 +1,22 @@
+# Godot 4+
+.godot/
+*.translation
+export_presets.cfg
+
+# Blender backups
+*.blend1
+*.blend2
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+*.swp
+*.tmp
+.vscode/
+.idea/
+
+# Python / tools
+__pycache__/
+*.pyc
+.venv/
+.env
